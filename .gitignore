@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+database/students.db
+.env
+.DS_Store
